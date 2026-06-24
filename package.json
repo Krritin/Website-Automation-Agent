@@ -1,0 +1,35 @@
+{
+  "name": "website-automation-agent",
+  "version": "1.0.0",
+  "description": "Playwright website automation agent (DOM + LLM modes) that intelligently fills the Name and Description fields on any web form.",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "start:dom": "cross-env MODE=dom tsx src/index.ts",
+    "start:llm": "cross-env MODE=llm tsx src/index.ts",
+    "start:headed": "cross-env HEADLESS=false tsx src/index.ts",
+    "start:headless": "cross-env HEADLESS=true tsx src/index.ts",
+    "build": "tsc --noEmit",
+    "install:browsers": "playwright install chromium"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "agent",
+    "forms",
+    "llm"
+  ],
+  "author": "Krritin Keshan",
+  "license": "MIT",
+  "dependencies": {
+    "cross-env": "latest",
+    "dotenv": "latest",
+    "openai": "latest",
+    "playwright": "latest",
+    "tsx": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "typescript": "latest"
+  }
+}
